@@ -1,0 +1,25 @@
+# Realm of Ruin - Dependencies
+# Python 3.11+ required
+
+# Game Engine
+ursina>=6.0.0
+
+# AI and Behavior Trees
+py_trees>=2.2.3
+
+# Pathfinding
+pathfinding>=1.0.1
+
+# Networking
+twisted>=23.10.0
+
+# Core Libraries
+numpy>=1.26.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Logging
+loguru>=0.7.0
+
+# Testing
+pytest>=7.4.0

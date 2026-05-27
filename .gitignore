@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ursina
+*.blend1
+*.blend2
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# C++ Build
+extensions/build/
+extensions/*.so
+extensions/*.pyd
+extensions/*.dll
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Game Data
+saves/
+screenshots/
